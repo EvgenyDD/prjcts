@@ -12,3 +12,5 @@
 *.bin
 *.elf
 .dep/*
+*/build/*
+.mxproject
